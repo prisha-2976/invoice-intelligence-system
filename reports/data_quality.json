@@ -1,0 +1,31 @@
+{
+  "invoices": 5543,
+  "failing_any_check": 1336,
+  "failing_any_check_pct": 24.10247158578387,
+  "no_po_match": 1336,
+  "no_po_match_pct": 24.10247158578387,
+  "matched_but_qty_mismatch": 0,
+  "matched_but_dollar_mismatch": 0,
+  "late_receiving": 0,
+  "worst_months": [
+    {
+      "month": "2025-01",
+      "failed_pct": 100.0,
+      "invoices": 140
+    },
+    {
+      "month": "2024-12",
+      "failed_pct": 98.45814977973568,
+      "invoices": 454
+    },
+    {
+      "month": "2024-11",
+      "failed_pct": 98.45132743362832,
+      "invoices": 452
+    }
+  ],
+  "unmatched_po_number_range": [
+    12311,
+    13661
+  ]
+}

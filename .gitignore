@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+.ipynb_checkpoints/
+.DS_Store
+
+# Data (put your own inventory.db in data/; the demo DB can be regenerated)
+data/*.db
+data/*.csv

@@ -1,0 +1,900 @@
+{
+  "vendors": {
+    "10000": "MAJESTIC FINE WINES        ",
+    "1003": "BRONCO WINE COMPANY        ",
+    "10050": "Russian Standard Vodka     ",
+    "105": "ALTAMAR BRANDS LLC         ",
+    "10754": "PERFECTA WINES             ",
+    "1128": "BROWN-FORMAN CORP          ",
+    "11567": "CAMPARI AMERICA            ",
+    "1189": "BULLY BOY DISTILLERS       ",
+    "12331": "STELLAR IMPORTING CO LLC   ",
+    "12546": "JIM BEAM BRANDS COMPANY    ",
+    "1265": "BLACK ROCK SPIRITS LLC     ",
+    "1273": "CALEDONIA SPIRITS INC      ",
+    "1392": "CONSTELLATION BRANDS INC   ",
+    "1439": "CAPSTONE INTERNATIONAL     ",
+    "1485": "CASTLE BRANDS CORP.        ",
+    "1587": "VINEYARD BRANDS INC        ",
+    "1590": "DIAGEO CHATEAU ESTATE WINES",
+    "1601": "VRANKEN AMERICA            ",
+    "1650": "Circa Wines                ",
+    "1655": "FABRIZIA SPIRITS LLC       ",
+    "1703": "ALISA CARR BEVERAGES           ",
+    "17031": "FLAG HILL WINERY & VINEYARD",
+    "17032": "JEWELL TOWNE VINEYARDS     ",
+    "17033": "SEA BREEZE CELLARS LLC     ",
+    "17035": "PERNOD RICARD USA          ",
+    "17037": "Dunn Wine Brokers          ",
+    "172662": "SWEETWATER FARM         ",
+    "173357": "TAMWORTH DISTILLING        ",
+    "2": "IRA GOLDMAN AND WILLIAMS, LLP          ",
+    "200": "AMERICAN SPIRITS EXCHANGE  ",
+    "2000": "SOUTHERN WINE & SPIRITS NE ",
+    "201359": "FLAVOR ESSENCE INC         ",
+    "2242": "DELICATO VINEYARDS INC     ",
+    "2396": "BLACK PRINCE DISTILLERY INC",
+    "2450": "DJINN SPIRITS LLC          ",
+    "2496": "DUGGANS DISTILLED PRODUCTS ",
+    "2555": "DISARONNO INTERNATIONAL LLC",
+    "2561": "EDRINGTON AMERICAS         ",
+    "287": "APPOLO VINEYARDS LLC       ",
+    "28750": "SMOKY QUARTZ DISTILLERY LLC",
+    "2876": "CENTEUR IMPORTS LLC        ",
+    "28776": "TALL SHIP DISTILLERY LLC   ",
+    "3089": "SIDNEY FRANK IMPORTING CO  ",
+    "3252": "E & J GALLO WINERY         ",
+    "3551": "GILMANTON WINERY & VINEYARD",
+    "3664": "WILLIAM GRANT & SONS INC   ",
+    "388": "ATLANTIC IMPORTING COMPANY ",
+    "3924": "HEAVEN HILL DISTILLERIES   ",
+    "3950": "HOOD RIVER DISTILLERS, Inc.",
+    "3951": "HIGHLAND WINE MERCHANTS LLC",
+    "3960": "DIAGEO NORTH AMERICA INC   ",
+    "4380": "CHARLES JACQUIN ET CIE INC ",
+    "4425": "MARTIGNETTI COMPANIES ",
+    "4466": "AMERICAN VINTAGE BEVERAGE  ",
+    "4550": "KLIN SPIRITS LLC           ",
+    "4692": "KOBRAND CORPORATION        ",
+    "480": "BACARDI USA INC            ",
+    "4848": "LAIRD & CO                 ",
+    "4901": "LAUREATE IMPORTS CO        ",
+    "4950": "LATITUDE BEVERAGE COMPANY  ",
+    "5083": "LOYAL DOG WINERY           ",
+    "516": "BANFI PRODUCTS CORP        ",
+    "5270": "MANGO BOTTLING INC         ",
+    "54": "AAPER ALCOHOL & CHEMICAL CO",
+    "5455": "MARSALLE COMPANY           ",
+    "5612": "MILTONS DISTRIBUTING CO    ",
+    "5992": "MCCORMICK DISTILLING CO    ",
+    "60": "ADAMBA IMPORTS INTL INC    ",
+    "6213": "MHW LTD                    ",
+    "6215": "MOONLIGHT MEADERY          ",
+    "6280": "UNCORKED       ",
+    "6355": "NICHE W & S                ",
+    "6359": "OLE SMOKY DISTILLERY LLC   ",
+    "653": "STATE WINE & SPIRITS   ",
+    "660": "SAZERAC NORTH AMERICA INC. ",
+    "6785": "PALM BAY INTERNATIONAL INC ",
+    "6830": "PARK STREET IMPORTS LLC    ",
+    "7153": "PINE STATE TRADING CO      ",
+    "7154": "PREMIER DISTRIBUTORS       ",
+    "7239": "REMY COINTREAU USA INC     ",
+    "7240": "PREMIUM PORT WINES, INC.   ",
+    "7245": "PROXIMO SPIRITS INC.       ",
+    "7255": "PSP WINES ",
+    "7749": "R.P.IMPORTS INC            ",
+    "8004": "SAZERAC CO INC             ",
+    "8112": "MOET HENNESSY USA INC      ",
+    "8150": "SEA HAGG DISTILLERY LLC    ",
+    "8320": "SHAW ROSS INT L IMP LTD    ",
+    "8352": "LUXCO INC                  ",
+    "8663": "STAR INDUSTRIES INC.       ",
+    "8664": "STOLI GROUP,(USA) LLC      ",
+    "8673": "STE MICHELLE WINE ESTATES  ",
+    "8735": "SURVILLE ENTERPRISES CORP  ",
+    "8892": "TRINCHERO FAMILY ESTATES   ",
+    "8920": "TAKARA SAKE USA INC        ",
+    "90010": "VINEXTRA INC               ",
+    "90011": "FORTUNE WINE BROKERS LLC   ",
+    "90017": "THE IMPORTED GRAPE LLC     ",
+    "90024": "VINILANDIA USA             ",
+    "90026": "SILVER MOUNTAIN CIDERS     ",
+    "90027": "POVERTY LANE ORCHARDS      ",
+    "90032": "LABELLE VYDS AND WINERY    ",
+    "90033": "FANTASY FINE WINES CORP    ",
+    "90037": "THE PIERPONT GROUP LLC     ",
+    "90046": "CANDIA VINEYARDS           ",
+    "90047": "CRUSH WINES                ",
+    "90051": "FULCHINO VINEYARD INC      ",
+    "90052": "HAUNTING WHISPER VYDS      ",
+    "90053": "INCREDIBREW INC            ",
+    "90056": "SWEET BABY VINEYARD        ",
+    "90057": "WALPOLE MTN VIEW WINERY    ",
+    "90058": "ZORVINO VINEYARDS          ",
+    "90059": "BLACK COVE BEVERAGES       ",
+    "9099": "TRUETT HURST               ",
+    "9165": "ULTRA BEVERAGE COMPANY LLP ",
+    "9206": "PHILLIPS PRODUCTS CO.      ",
+    "9260": "TY KU LLC                  ",
+    "9552": "M S WALKER INC             ",
+    "9622": "WEIN BAUER INC             ",
+    "9625": "WESTERN SPIRITS BEVERAGE CO",
+    "9744": "FREDERICK WILDMAN & SONS   ",
+    "9751": "VINEDREA WINES LLC         ",
+    "9815": "WINE GROUP INC             ",
+    "9819": "TREASURY WINE ESTATES      ",
+    "98450": "Serralles Usa LLC          ",
+    "99166": "STARK BREWING COMPANY      "
+  },
+  "vendor_stats": {
+    "10000": {
+      "invoices": 55,
+      "median_freight": 342.19,
+      "median_freight_ratio": 0.005,
+      "median_days_to_pay": 37.0
+    },
+    "1003": {
+      "invoices": 26,
+      "median_freight": 0.305,
+      "median_freight_ratio": 0.005,
+      "median_days_to_pay": 36.5
+    },
+    "10050": {
+      "invoices": 51,
+      "median_freight": 8.04,
+      "median_freight_ratio": 0.0052,
+      "median_days_to_pay": 36.0
+    },
+    "105": {
+      "invoices": 40,
+      "median_freight": 1.16,
+      "median_freight_ratio": 0.0052,
+      "median_days_to_pay": 34.0
+    },
+    "10754": {
+      "invoices": 55,
+      "median_freight": 511.44,
+      "median_freight_ratio": 0.0049,
+      "median_days_to_pay": 34.0
+    },
+    "1128": {
+      "invoices": 55,
+      "median_freight": 1269.52,
+      "median_freight_ratio": 0.0049,
+      "median_days_to_pay": 38.0
+    },
+    "11567": {
+      "invoices": 55,
+      "median_freight": 372.98,
+      "median_freight_ratio": 0.005,
+      "median_days_to_pay": 37.0
+    },
+    "1189": {
+      "invoices": 53,
+      "median_freight": 8.71,
+      "median_freight_ratio": 0.005,
+      "median_days_to_pay": 35.0
+    },
+    "12331": {
+      "invoices": 51,
+      "median_freight": 1.77,
+      "median_freight_ratio": 0.0049,
+      "median_days_to_pay": 38.0
+    },
+    "12546": {
+      "invoices": 55,
+      "median_freight": 2343.39,
+      "median_freight_ratio": 0.0051,
+      "median_days_to_pay": 35.0
+    },
+    "1265": {
+      "invoices": 18,
+      "median_freight": 0.405,
+      "median_freight_ratio": 0.005,
+      "median_days_to_pay": 36.5
+    },
+    "1273": {
+      "invoices": 54,
+      "median_freight": 20.89,
+      "median_freight_ratio": 0.005,
+      "median_days_to_pay": 35.0
+    },
+    "1392": {
+      "invoices": 55,
+      "median_freight": 1486.21,
+      "median_freight_ratio": 0.005,
+      "median_days_to_pay": 38.0
+    },
+    "1439": {
+      "invoices": 1,
+      "median_freight": 0.27,
+      "median_freight_ratio": 0.0049,
+      "median_days_to_pay": 31.0
+    },
+    "1485": {
+      "invoices": 55,
+      "median_freight": 136.7,
+      "median_freight_ratio": 0.0049,
+      "median_days_to_pay": 37.0
+    },
+    "1587": {
+      "invoices": 58,
+      "median_freight": 93.84,
+      "median_freight_ratio": 0.005,
+      "median_days_to_pay": 35.0
+    },
+    "1590": {
+      "invoices": 55,
+      "median_freight": 114.24,
+      "median_freight_ratio": 0.0052,
+      "median_days_to_pay": 36.0
+    },
+    "1601": {
+      "invoices": 54,
+      "median_freight": 11.215,
+      "median_freight_ratio": 0.0049,
+      "median_days_to_pay": 34.0
+    },
+    "1650": {
+      "invoices": 43,
+      "median_freight": 1.89,
+      "median_freight_ratio": 0.0049,
+      "median_days_to_pay": 38.0
+    },
+    "1655": {
+      "invoices": 54,
+      "median_freight": 25.005,
+      "median_freight_ratio": 0.0051,
+      "median_days_to_pay": 35.0
+    },
+    "1703": {
+      "invoices": 19,
+      "median_freight": 3.34,
+      "median_freight_ratio": 0.005,
+      "median_days_to_pay": 38.0
+    },
+    "17031": {
+      "invoices": 55,
+      "median_freight": 27.57,
+      "median_freight_ratio": 0.005,
+      "median_days_to_pay": 34.0
+    },
+    "17032": {
+      "invoices": 54,
+      "median_freight": 4.455,
+      "median_freight_ratio": 0.0051,
+      "median_days_to_pay": 35.5
+    },
+    "17033": {
+      "invoices": 53,
+      "median_freight": 5.85,
+      "median_freight_ratio": 0.0049,
+      "median_days_to_pay": 33.0
+    },
+    "17035": {
+      "invoices": 55,
+      "median_freight": 2243.17,
+      "median_freight_ratio": 0.005,
+      "median_days_to_pay": 36.0
+    },
+    "17037": {
+      "invoices": 50,
+      "median_freight": 3.82,
+      "median_freight_ratio": 0.005,
+      "median_days_to_pay": 36.0
+    },
+    "172662": {
+      "invoices": 29,
+      "median_freight": 3.94,
+      "median_freight_ratio": 0.0052,
+      "median_days_to_pay": 36.0
+    },
+    "173357": {
+      "invoices": 45,
+      "median_freight": 3.18,
+      "median_freight_ratio": 0.005,
+      "median_days_to_pay": 33.0
+    },
+    "2": {
+      "invoices": 4,
+      "median_freight": 0.425,
+      "median_freight_ratio": 0.005,
+      "median_days_to_pay": 35.0
+    },
+    "200": {
+      "invoices": 6,
+      "median_freight": 0.595,
+      "median_freight_ratio": 0.0051,
+      "median_days_to_pay": 35.5
+    },
+    "2000": {
+      "invoices": 67,
+      "median_freight": 294.77,
+      "median_freight_ratio": 0.005,
+      "median_days_to_pay": 36.0
+    },
+    "201359": {
+      "invoices": 1,
+      "median_freight": 0.09,
+      "median_freight_ratio": 0.0053,
+      "median_days_to_pay": 38.0
+    },
+    "2242": {
+      "invoices": 55,
+      "median_freight": 142.71,
+      "median_freight_ratio": 0.0051,
+      "median_days_to_pay": 36.0
+    },
+    "2396": {
+      "invoices": 35,
+      "median_freight": 0.28,
+      "median_freight_ratio": 0.005,
+      "median_days_to_pay": 32.0
+    },
+    "2450": {
+      "invoices": 51,
+      "median_freight": 3.45,
+      "median_freight_ratio": 0.005,
+      "median_days_to_pay": 36.0
+    },
+    "2496": {
+      "invoices": 55,
+      "median_freight": 11.39,
+      "median_freight_ratio": 0.0049,
+      "median_days_to_pay": 34.0
+    },
+    "2555": {
+      "invoices": 55,
+      "median_freight": 93.52,
+      "median_freight_ratio": 0.0051,
+      "median_days_to_pay": 36.0
+    },
+    "2561": {
+      "invoices": 54,
+      "median_freight": 161.085,
+      "median_freight_ratio": 0.005,
+      "median_days_to_pay": 34.0
+    },
+    "287": {
+      "invoices": 13,
+      "median_freight": 0.66,
+      "median_freight_ratio": 0.0052,
+      "median_days_to_pay": 37.0
+    },
+    "28750": {
+      "invoices": 48,
+      "median_freight": 5.415,
+      "median_freight_ratio": 0.0049,
+      "median_days_to_pay": 35.0
+    },
+    "2876": {
+      "invoices": 38,
+      "median_freight": 0.495,
+      "median_freight_ratio": 0.005,
+      "median_days_to_pay": 34.5
+    },
+    "28776": {
+      "invoices": 51,
+      "median_freight": 3.04,
+      "median_freight_ratio": 0.0052,
+      "median_days_to_pay": 35.0
+    },
+    "3089": {
+      "invoices": 55,
+      "median_freight": 147.49,
+      "median_freight_ratio": 0.0049,
+      "median_days_to_pay": 37.0
+    },
+    "3252": {
+      "invoices": 55,
+      "median_freight": 1133.44,
+      "median_freight_ratio": 0.005,
+      "median_days_to_pay": 38.0
+    },
+    "3551": {
+      "invoices": 8,
+      "median_freight": 0.675,
+      "median_freight_ratio": 0.0049,
+      "median_days_to_pay": 40.5
+    },
+    "3664": {
+      "invoices": 55,
+      "median_freight": 543.71,
+      "median_freight_ratio": 0.005,
+      "median_days_to_pay": 36.0
+    },
+    "388": {
+      "invoices": 53,
+      "median_freight": 2.97,
+      "median_freight_ratio": 0.0052,
+      "median_days_to_pay": 36.0
+    },
+    "3924": {
+      "invoices": 55,
+      "median_freight": 228.67,
+      "median_freight_ratio": 0.005,
+      "median_days_to_pay": 36.0
+    },
+    "3950": {
+      "invoices": 36,
+      "median_freight": 1.32,
+      "median_freight_ratio": 0.0051,
+      "median_days_to_pay": 36.5
+    },
+    "3951": {
+      "invoices": 7,
+      "median_freight": 1.37,
+      "median_freight_ratio": 0.005,
+      "median_days_to_pay": 37.0
+    },
+    "3960": {
+      "invoices": 55,
+      "median_freight": 4581.05,
+      "median_freight_ratio": 0.0048,
+      "median_days_to_pay": 35.0
+    },
+    "4380": {
+      "invoices": 55,
+      "median_freight": 28.71,
+      "median_freight_ratio": 0.0049,
+      "median_days_to_pay": 35.0
+    },
+    "4425": {
+      "invoices": 82,
+      "median_freight": 1810.885,
+      "median_freight_ratio": 0.0051,
+      "median_days_to_pay": 38.0
+    },
+    "4466": {
+      "invoices": 55,
+      "median_freight": 11.46,
+      "median_freight_ratio": 0.005,
+      "median_days_to_pay": 37.0
+    },
+    "4550": {
+      "invoices": 54,
+      "median_freight": 9.015,
+      "median_freight_ratio": 0.005,
+      "median_days_to_pay": 34.0
+    },
+    "4692": {
+      "invoices": 55,
+      "median_freight": 152.01,
+      "median_freight_ratio": 0.005,
+      "median_days_to_pay": 35.0
+    },
+    "480": {
+      "invoices": 55,
+      "median_freight": 1410.91,
+      "median_freight_ratio": 0.0049,
+      "median_days_to_pay": 35.0
+    },
+    "4848": {
+      "invoices": 55,
+      "median_freight": 11.46,
+      "median_freight_ratio": 0.0051,
+      "median_days_to_pay": 37.0
+    },
+    "4901": {
+      "invoices": 1,
+      "median_freight": 0.72,
+      "median_freight_ratio": 0.0051,
+      "median_days_to_pay": 41.0
+    },
+    "4950": {
+      "invoices": 55,
+      "median_freight": 23.23,
+      "median_freight_ratio": 0.005,
+      "median_days_to_pay": 35.0
+    },
+    "5083": {
+      "invoices": 3,
+      "median_freight": 1.28,
+      "median_freight_ratio": 0.0045,
+      "median_days_to_pay": 29.0
+    },
+    "516": {
+      "invoices": 55,
+      "median_freight": 145.36,
+      "median_freight_ratio": 0.0051,
+      "median_days_to_pay": 35.0
+    },
+    "5270": {
+      "invoices": 38,
+      "median_freight": 19.15,
+      "median_freight_ratio": 0.0049,
+      "median_days_to_pay": 37.0
+    },
+    "54": {
+      "invoices": 1,
+      "median_freight": 0.48,
+      "median_freight_ratio": 0.0046,
+      "median_days_to_pay": 43.0
+    },
+    "5455": {
+      "invoices": 55,
+      "median_freight": 16.35,
+      "median_freight_ratio": 0.005,
+      "median_days_to_pay": 37.0
+    },
+    "5612": {
+      "invoices": 10,
+      "median_freight": 0.445,
+      "median_freight_ratio": 0.005,
+      "median_days_to_pay": 37.5
+    },
+    "5992": {
+      "invoices": 54,
+      "median_freight": 25.37,
+      "median_freight_ratio": 0.0049,
+      "median_days_to_pay": 34.5
+    },
+    "60": {
+      "invoices": 35,
+      "median_freight": 10.62,
+      "median_freight_ratio": 0.0048,
+      "median_days_to_pay": 36.0
+    },
+    "6213": {
+      "invoices": 55,
+      "median_freight": 169.55,
+      "median_freight_ratio": 0.005,
+      "median_days_to_pay": 36.0
+    },
+    "6215": {
+      "invoices": 54,
+      "median_freight": 5.45,
+      "median_freight_ratio": 0.005,
+      "median_days_to_pay": 34.0
+    },
+    "6280": {
+      "invoices": 7,
+      "median_freight": 1.91,
+      "median_freight_ratio": 0.0053,
+      "median_days_to_pay": 41.0
+    },
+    "6355": {
+      "invoices": 55,
+      "median_freight": 5.07,
+      "median_freight_ratio": 0.0051,
+      "median_days_to_pay": 35.0
+    },
+    "6359": {
+      "invoices": 54,
+      "median_freight": 20.315,
+      "median_freight_ratio": 0.005,
+      "median_days_to_pay": 34.5
+    },
+    "653": {
+      "invoices": 55,
+      "median_freight": 134.48,
+      "median_freight_ratio": 0.0051,
+      "median_days_to_pay": 36.0
+    },
+    "660": {
+      "invoices": 55,
+      "median_freight": 335.09,
+      "median_freight_ratio": 0.005,
+      "median_days_to_pay": 37.0
+    },
+    "6785": {
+      "invoices": 55,
+      "median_freight": 242.73,
+      "median_freight_ratio": 0.005,
+      "median_days_to_pay": 36.0
+    },
+    "6830": {
+      "invoices": 32,
+      "median_freight": 7.87,
+      "median_freight_ratio": 0.0051,
+      "median_days_to_pay": 36.0
+    },
+    "7153": {
+      "invoices": 55,
+      "median_freight": 283.77,
+      "median_freight_ratio": 0.005,
+      "median_days_to_pay": 34.0
+    },
+    "7154": {
+      "invoices": 54,
+      "median_freight": 7.5,
+      "median_freight_ratio": 0.005,
+      "median_days_to_pay": 38.0
+    },
+    "7239": {
+      "invoices": 55,
+      "median_freight": 302.94,
+      "median_freight_ratio": 0.005,
+      "median_days_to_pay": 36.0
+    },
+    "7240": {
+      "invoices": 53,
+      "median_freight": 5.35,
+      "median_freight_ratio": 0.005,
+      "median_days_to_pay": 36.0
+    },
+    "7245": {
+      "invoices": 55,
+      "median_freight": 667.11,
+      "median_freight_ratio": 0.0051,
+      "median_days_to_pay": 35.0
+    },
+    "7255": {
+      "invoices": 54,
+      "median_freight": 11.72,
+      "median_freight_ratio": 0.005,
+      "median_days_to_pay": 34.0
+    },
+    "7749": {
+      "invoices": 16,
+      "median_freight": 3.015,
+      "median_freight_ratio": 0.0049,
+      "median_days_to_pay": 36.0
+    },
+    "8004": {
+      "invoices": 55,
+      "median_freight": 904.7,
+      "median_freight_ratio": 0.0049,
+      "median_days_to_pay": 35.0
+    },
+    "8112": {
+      "invoices": 55,
+      "median_freight": 823.18,
+      "median_freight_ratio": 0.0051,
+      "median_days_to_pay": 35.0
+    },
+    "8150": {
+      "invoices": 54,
+      "median_freight": 14.55,
+      "median_freight_ratio": 0.005,
+      "median_days_to_pay": 37.5
+    },
+    "8320": {
+      "invoices": 55,
+      "median_freight": 54.52,
+      "median_freight_ratio": 0.005,
+      "median_days_to_pay": 34.0
+    },
+    "8352": {
+      "invoices": 55,
+      "median_freight": 177.03,
+      "median_freight_ratio": 0.0049,
+      "median_days_to_pay": 35.0
+    },
+    "8663": {
+      "invoices": 13,
+      "median_freight": 0.95,
+      "median_freight_ratio": 0.0052,
+      "median_days_to_pay": 35.0
+    },
+    "8664": {
+      "invoices": 55,
+      "median_freight": 344.43,
+      "median_freight_ratio": 0.005,
+      "median_days_to_pay": 34.0
+    },
+    "8673": {
+      "invoices": 55,
+      "median_freight": 309.33,
+      "median_freight_ratio": 0.005,
+      "median_days_to_pay": 33.0
+    },
+    "8735": {
+      "invoices": 54,
+      "median_freight": 3.805,
+      "median_freight_ratio": 0.005,
+      "median_days_to_pay": 34.5
+    },
+    "8892": {
+      "invoices": 55,
+      "median_freight": 196.77,
+      "median_freight_ratio": 0.005,
+      "median_days_to_pay": 33.0
+    },
+    "8920": {
+      "invoices": 55,
+      "median_freight": 4.55,
+      "median_freight_ratio": 0.0052,
+      "median_days_to_pay": 34.0
+    },
+    "90010": {
+      "invoices": 55,
+      "median_freight": 8.73,
+      "median_freight_ratio": 0.005,
+      "median_days_to_pay": 36.0
+    },
+    "90011": {
+      "invoices": 53,
+      "median_freight": 3.84,
+      "median_freight_ratio": 0.005,
+      "median_days_to_pay": 36.0
+    },
+    "90017": {
+      "invoices": 47,
+      "median_freight": 1.58,
+      "median_freight_ratio": 0.0049,
+      "median_days_to_pay": 34.0
+    },
+    "90024": {
+      "invoices": 55,
+      "median_freight": 44.67,
+      "median_freight_ratio": 0.005,
+      "median_days_to_pay": 35.0
+    },
+    "90026": {
+      "invoices": 2,
+      "median_freight": 0.18,
+      "median_freight_ratio": 0.0047,
+      "median_days_to_pay": 30.5
+    },
+    "90027": {
+      "invoices": 47,
+      "median_freight": 3.09,
+      "median_freight_ratio": 0.005,
+      "median_days_to_pay": 33.0
+    },
+    "90032": {
+      "invoices": 54,
+      "median_freight": 9.915,
+      "median_freight_ratio": 0.0051,
+      "median_days_to_pay": 36.0
+    },
+    "90033": {
+      "invoices": 2,
+      "median_freight": 0.305,
+      "median_freight_ratio": 0.0047,
+      "median_days_to_pay": 29.0
+    },
+    "90037": {
+      "invoices": 25,
+      "median_freight": 0.73,
+      "median_freight_ratio": 0.0049,
+      "median_days_to_pay": 36.0
+    },
+    "90046": {
+      "invoices": 50,
+      "median_freight": 2.905,
+      "median_freight_ratio": 0.0051,
+      "median_days_to_pay": 34.5
+    },
+    "90047": {
+      "invoices": 55,
+      "median_freight": 21.89,
+      "median_freight_ratio": 0.0049,
+      "median_days_to_pay": 34.0
+    },
+    "90051": {
+      "invoices": 34,
+      "median_freight": 1.24,
+      "median_freight_ratio": 0.0049,
+      "median_days_to_pay": 34.5
+    },
+    "90052": {
+      "invoices": 30,
+      "median_freight": 0.79,
+      "median_freight_ratio": 0.0051,
+      "median_days_to_pay": 33.5
+    },
+    "90053": {
+      "invoices": 52,
+      "median_freight": 2.26,
+      "median_freight_ratio": 0.0049,
+      "median_days_to_pay": 34.5
+    },
+    "90056": {
+      "invoices": 54,
+      "median_freight": 10.44,
+      "median_freight_ratio": 0.005,
+      "median_days_to_pay": 35.5
+    },
+    "90057": {
+      "invoices": 32,
+      "median_freight": 1.065,
+      "median_freight_ratio": 0.0051,
+      "median_days_to_pay": 35.0
+    },
+    "90058": {
+      "invoices": 55,
+      "median_freight": 6.91,
+      "median_freight_ratio": 0.005,
+      "median_days_to_pay": 34.0
+    },
+    "90059": {
+      "invoices": 8,
+      "median_freight": 5.3,
+      "median_freight_ratio": 0.0051,
+      "median_days_to_pay": 38.0
+    },
+    "9099": {
+      "invoices": 1,
+      "median_freight": 1.25,
+      "median_freight_ratio": 0.0053,
+      "median_days_to_pay": 31.0
+    },
+    "9165": {
+      "invoices": 55,
+      "median_freight": 1231.39,
+      "median_freight_ratio": 0.0051,
+      "median_days_to_pay": 37.0
+    },
+    "9206": {
+      "invoices": 55,
+      "median_freight": 38.22,
+      "median_freight_ratio": 0.0051,
+      "median_days_to_pay": 36.0
+    },
+    "9260": {
+      "invoices": 50,
+      "median_freight": 2.355,
+      "median_freight_ratio": 0.005,
+      "median_days_to_pay": 33.0
+    },
+    "9552": {
+      "invoices": 55,
+      "median_freight": 942.84,
+      "median_freight_ratio": 0.0049,
+      "median_days_to_pay": 36.0
+    },
+    "9622": {
+      "invoices": 53,
+      "median_freight": 3.91,
+      "median_freight_ratio": 0.005,
+      "median_days_to_pay": 35.0
+    },
+    "9625": {
+      "invoices": 55,
+      "median_freight": 28.83,
+      "median_freight_ratio": 0.005,
+      "median_days_to_pay": 35.0
+    },
+    "9744": {
+      "invoices": 55,
+      "median_freight": 57.18,
+      "median_freight_ratio": 0.005,
+      "median_days_to_pay": 36.0
+    },
+    "9751": {
+      "invoices": 20,
+      "median_freight": 1.175,
+      "median_freight_ratio": 0.0053,
+      "median_days_to_pay": 39.0
+    },
+    "9815": {
+      "invoices": 55,
+      "median_freight": 505.13,
+      "median_freight_ratio": 0.0051,
+      "median_days_to_pay": 36.0
+    },
+    "9819": {
+      "invoices": 55,
+      "median_freight": 240.94,
+      "median_freight_ratio": 0.0049,
+      "median_days_to_pay": 33.0
+    },
+    "98450": {
+      "invoices": 54,
+      "median_freight": 12.96,
+      "median_freight_ratio": 0.0052,
+      "median_days_to_pay": 36.0
+    },
+    "99166": {
+      "invoices": 12,
+      "median_freight": 5.715,
+      "median_freight_ratio": 0.005,
+      "median_days_to_pay": 36.5
+    }
+  },
+  "defaults": {
+    "invoice_quantity": 423.0,
+    "invoice_dollars": 4765.45,
+    "line_items": 14,
+    "avg_receiving_delay": 7.746987951807229,
+    "median_days_to_pay": 35.0
+  },
+  "n_invoices": 5543,
+  "date_range": [
+    "2024-01-04",
+    "2025-01-10"
+  ]
+}

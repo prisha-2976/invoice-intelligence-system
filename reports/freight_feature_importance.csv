@@ -1,0 +1,10 @@
+feature,importance,std
+invoice_dollars,885.44609996641,11.25537937287417
+vendor_number,0.612509312898186,0.6105741640003775
+invoice_quantity,0.0,0.0
+total_item_quantity,0.0,0.0
+line_items,0.0,0.0
+dollars_per_unit,0.0,0.0
+days_po_to_invoice,0.0,0.0
+invoice_month,0.0,0.0
+invoice_dow,0.0,0.0

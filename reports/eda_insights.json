@@ -1,0 +1,16 @@
+{
+  "invoices": 5543,
+  "total_invoice_dollars": 321900765.53,
+  "total_freight": 1640474.6900000002,
+  "median_freight": 24.73,
+  "freight_pct_of_spend": 0.5096212453235418,
+  "quality_fail_rate_pct": 24.10247158578387,
+  "invoices_without_po_match": 1336,
+  "overbilled_dollars": 0.0,
+  "top10_vendor_freight_share_pct": 65.3715388928067,
+  "corr_log_freight_log_dollars": 0.9947558681429162,
+  "worst_quality_vendor": [
+    "PARK STREET IMPORTS LLC    ",
+    0.40625
+  ]
+}

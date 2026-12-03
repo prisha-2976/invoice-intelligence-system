@@ -1,0 +1,88 @@
+{
+  "best_model": "xgboost",
+  "slow_days_threshold": 40.0,
+  "slow_quantile": 0.75,
+  "positive_rate": 0.2246076132058452,
+  "n_train": 4434,
+  "n_test": 1109,
+  "vendor_history_baseline": {
+    "precision": 0.5,
+    "recall": 0.00819672131147541,
+    "F1": 0.016129032258064516,
+    "ROC_AUC": 0.5276461669667393,
+    "PR_AUC": 0.23493383324000547,
+    "confusion": {
+      "tn": 863,
+      "fp": 2,
+      "fn": 242,
+      "tp": 2
+    }
+  },
+  "models": {
+    "logistic_regression": {
+      "cv_ROC_AUC": 0.6895642896633275,
+      "test": {
+        "precision": 0.37360178970917224,
+        "recall": 0.6844262295081968,
+        "F1": 0.4833574529667149,
+        "ROC_AUC": 0.73264474556998,
+        "PR_AUC": 0.38838351454539,
+        "confusion": {
+          "tn": 585,
+          "fp": 280,
+          "fn": 77,
+          "tp": 167
+        }
+      },
+      "best_params": {
+        "C": 0.1
+      }
+    },
+    "random_forest": {
+      "cv_ROC_AUC": 0.7048238586987509,
+      "test": {
+        "precision": 0.3940774487471526,
+        "recall": 0.7090163934426229,
+        "F1": 0.5065885797950219,
+        "ROC_AUC": 0.7682981142802995,
+        "PR_AUC": 0.44616018645484484,
+        "confusion": {
+          "tn": 599,
+          "fp": 266,
+          "fn": 71,
+          "tp": 173
+        }
+      },
+      "best_params": {
+        "n_estimators": 250,
+        "min_samples_leaf": 3,
+        "max_features": 0.6,
+        "max_depth": 8
+      }
+    },
+    "xgboost": {
+      "cv_ROC_AUC": 0.7103234897252757,
+      "test": {
+        "precision": 0.36489151873767256,
+        "recall": 0.7581967213114754,
+        "F1": 0.49267643142476697,
+        "ROC_AUC": 0.7601700938121861,
+        "PR_AUC": 0.4240106388085529,
+        "confusion": {
+          "tn": 543,
+          "fp": 322,
+          "fn": 59,
+          "tp": 185
+        }
+      },
+      "best_params": {
+        "subsample": 0.9,
+        "n_estimators": 150,
+        "min_child_weight": 5,
+        "max_depth": 3,
+        "learning_rate": 0.03,
+        "colsample_bytree": 0.9
+      }
+    }
+  }
+}
