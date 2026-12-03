@@ -105,11 +105,16 @@ Docker: `docker build -t invoice-intelligence . && docker run -p 8501:8501 invoi
 - Payment speed is predicted from invoice-time signals; real deployments would add payment terms and vendor contracts.
 - SQLite is used for portability; a production system would read from a warehouse and monitor drift.
 
+## Data
+
+The invoice data comes from a publicly shared `inventory.db` file (source: <https://drive.google.com/file/d/1uDueh1hCUDPuQ6qdtIe7gv8qpH4iI5_G/view>).
+I did not create this dataset and do not claim ownership of it; `data/processed/invoices.csv` is a
+processed extract used only for this educational project. If the data owner asks for it to be removed,
+I will remove it.
+
 ## Author
 
-Prisha Verma, [github.com/prisha-2976](https://github.com/prisha-2976). The project layout follows the public
-description of Ayushi Mishra's Invoice Intelligence System course; the data investigation, baselines, tests and
-app were built on top of it.
+Prisha Verma, [github.com/prisha-2976](https://github.com/prisha-2976).
 
 ## License
 
